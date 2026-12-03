@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-login-manager-backend: login manager backend component model.
 //!
 //! Real implementation: backends, events, validation, deterministic storage.
