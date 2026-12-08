@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-login-manager-backend — display-manager session backend.
 //!
 //! Discovers Wayland/X11 session desktop files, detects the active
