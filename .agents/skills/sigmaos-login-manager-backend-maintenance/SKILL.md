@@ -1,6 +1,6 @@
 ---
 name: sigmaos-login-manager-backend-maintenance
-description: Maintain SigmaOS-login-manager-backend (system): login manager backend
+description: "Maintain SigmaOS-login-manager-backend (system): login manager backend"
 ---
 
 # SigmaOS-login-manager-backend Maintenance & Parity Skill
