@@ -4,7 +4,7 @@ login manager backend
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-login-manager-backend`
 - **Maturity:** Implemented
 - **Language:** rust
 
