@@ -3,7 +3,7 @@ name = "SigmaOS-login-manager-backend"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS login-manager-backend component - user_management"
+description = "login manager backend"
 
 [lib]
 name = "login_manager_backend"
